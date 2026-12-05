@@ -3,6 +3,8 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-WalkWhileEating/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-WalkWhileEating/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-WalkWhileEating/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-WalkWhileEating/releases/latest)
 
+<img width="960" height="540" alt="Walk While Eating" src="imgs/WalkWhileEating-thumbnail.png" />
+
 Walk While Eating lets you keep moving while the eating and drinking progress bar runs. Vanilla locks you in place until you're done; with this mod you can keep walking and looking around while you finish your meal or your tea.
 
 ## Features
